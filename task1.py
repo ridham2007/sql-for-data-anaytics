@@ -18,4 +18,3 @@ print(products)
 print(type(sample_product))
 sample_product=list(sample_product)
 print(type(sample_product))
-
